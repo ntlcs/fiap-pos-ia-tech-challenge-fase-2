@@ -515,7 +515,7 @@ O vídeo de demonstração apresenta:
 - integração com Google Gemini;
 - resultado do Prompt Engineering.
 
-**Link do vídeo:** `ADICIONAR LINK DO YOUTUBE OU VIMEO`
+**Vídeo de demonstração:** [Assistir no YouTube](https://youtu.be/wJHa0blD8_I)
 
 ---
 
